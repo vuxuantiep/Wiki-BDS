@@ -1,0 +1,107 @@
+site_name: BDS Platform Control Center
+site_description: Zentrale Dokumentation, Architektur, Workflows, Security und Monitoring der BDS-Plattform
+site_author: Tiep Vu Xuan
+repo_url: https://github.com/vuxuantiep/Wiki-BDS
+repo_name: Wiki-BDS
+
+theme:
+  name: material
+  language: de
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - toc.integrate
+    - content.code.copy
+    - content.tabs.link
+    - content.action.edit
+    - search.suggest
+    - search.highlight
+    - search.share
+  palette:
+    - scheme: default
+      primary: blue
+      accent: indigo
+    - scheme: slate
+      primary: blue
+      accent: indigo
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_generator: !!python/name:pymdownx.emoji.to_svg
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+
+plugins:
+  - search
+  - awesome-pages
+  - tags
+
+nav:
+  - Startseite: index.md
+
+  - Architektur:
+      - Überblick: architecture/overview.md
+      - Runtime Node: architecture/runtime-node.md
+      - Harbor Node: architecture/harbor-node.md
+      - LLM Pipeline: architecture/llm-pipeline.md
+      - Scraping Pipeline: architecture/scraping-pipeline.md
+      - Processing Pipeline: architecture/processing-pipeline.md
+      - Content Engine: architecture/content-engine.md
+      - OSINT Layer: architecture/osint-layer.md
+
+  - Workflows:
+      - Insight → Script → YouTube: workflows/insight-to-youtube.md
+      - Content Publishing Pipeline: workflows/content-publishing.md
+
+  - Monitoring:
+      - Grafana Dashboards: monitoring/grafana.md
+      - Uptime Kuma: monitoring/uptime-kuma.md
+
+  - Security:
+      - Harbor RBAC: security/harbor-rbac.md
+      - Harbor MFA: security/harbor-mfa.md
+      - Harbor Scanning: security/harbor-scanning.md
+      - Backup Strategy: security/backup-strategy.md
+
+  - API:
+      - OpenAPI Dokumentation: api/openapi.md
+
+  - Content Engine:
+      - Templates: content-engine/templates.md
+      - Scripts: content-engine/scripts.md
+      - Automation Hooks: content-engine/automation-hooks.md
+
+  - LLM:
+      - Ollama Setup: llm/ollama.md
+      - Hybrid Gateway: llm/hybrid-gateway.md
+      - Model Selection: llm/model-selection.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/vuxuantiep
